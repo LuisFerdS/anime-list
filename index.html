@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista de Animes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📺 Mi Lista de Animes</h1>
+        
+        <div class="user-section">
+            <select id="userSelect" onchange="changeUser()">
+                <option value="usuario1">Usuario 1</option>
+                <option value="usuario2">Usuario 2</option>
+                <option value="usuario3">Usuario 3</option>
+            </select>
+            <button onclick="addUser()">➕ Agregar Usuario</button>
+            <button onclick="deleteUser()">🗑️ Eliminar Usuario</button>
+        </div>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Buscar anime..." oninput="searchAnime()">
+            <button onclick="showAddForm()">➕ Agregar Anime</button>
+        </div>
+
+        <div id="addForm" class="add-form" style="display:none">
+            <select id="animeSelect"></select>
+            <button onclick="addAnime()">Agregar</button>
+            <button onclick="hideAddForm()">Cancelar</button>
+        </div>
+
+        <div id="animeList" class="anime-grid"></div>
+    </div>
+
+    <script src="data/anime-catalog.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

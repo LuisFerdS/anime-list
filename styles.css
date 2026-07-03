@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1a1a2e;
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #e94560;
+    font-size: 2.5rem;
+}
+
+.user-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.user-section select, 
+.user-section button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.user-section select {
+    background: #16213e;
+    color: #fff;
+    min-width: 150px;
+}
+
+.user-section button {
+    background: #e94560;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.user-section button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.search-section input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #16213e;
+    color: #fff;
+    font-size: 16px;
+}
+
+.search-section input::placeholder {
+    color: #888;
+}
+
+.search-section button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #e94560;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-section button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.add-form {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.add-form select {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #1a1a2e;
+    color: #fff;
+    min-width: 200px;
+}
+
+.add-form button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #e94560;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-form button:hover {
+    transform: scale(1.05);
+}
+
+.anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.anime-card {
+    background: #16213e;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    position: relative;
+}
+
+.anime-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(233, 69, 96, 0.3);
+}
+
+.anime-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.anime-card .info {
+    padding: 15px;
+}
+
+.anime-card .info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.anime-card .info p {
+    font-size: 14px;
+    color: #888;
+}
+
+.anime-card .remove-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e94560;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.anime-card .remove-btn:hover {
+    transform: scale(1.2);
+}
+
+.no-results {
+    text-align: center;
+    padding: 50px;
+    color: #888;
+    font-size: 18px;
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .anime-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+}
